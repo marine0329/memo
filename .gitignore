@@ -40,8 +40,7 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 
-# 메모 앱과 상관없는 파일
-/index.html
+# 메모 앱과 상관없는 파일 (landing 페이지)
 /mini/
 
 # Claude Code 개인 설정
